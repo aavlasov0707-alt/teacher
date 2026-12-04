@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#07182d"/><stop offset=".52" stop-color="#23354b"/><stop offset="1" stop-color="#8d6672"/></linearGradient>
+ <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#182c3b"/><stop offset=".55" stop-color="#263949"/><stop offset="1" stop-color="#102537"/></linearGradient>
+ <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6e514a"/><stop offset=".6" stop-color="#463b3a"/><stop offset="1" stop-color="#222c34"/></linearGradient>
+ <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#344455"/><stop offset="1" stop-color="#0b1727"/></linearGradient>
+ <linearGradient id="river" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#182f4c"/><stop offset=".5" stop-color="#122437"/><stop offset="1" stop-color="#091525"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#f9d6a2" stop-opacity=".65"/><stop offset="1" stop-color="#f9d6a2" stop-opacity="0"/></radialGradient>
+ <radialGradient id="blueglow"><stop stop-color="#69c6de" stop-opacity=".55"/><stop offset="1" stop-color="#69c6de" stop-opacity="0"/></radialGradient>
+ <pattern id="grain" patternUnits="userSpaceOnUse" width="110" height="95"><circle cx="7" cy="17" r="1" fill="#fff" opacity=".045"/><circle cx="52" cy="76" r="1" fill="#fff" opacity=".05"/><circle cx="87" cy="29" r=".7" fill="#fff" opacity=".06"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="13"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+ <pattern id="windows" width="85" height="90" patternUnits="userSpaceOnUse"><rect x="12" y="12" width="23" height="37" fill="#f1c78e" opacity=".2"/><rect x="50" y="12" width="24" height="37" fill="#9ca3af" opacity=".19"/></pattern>
+ <pattern id="books" width="108" height="90" patternUnits="userSpaceOnUse"><rect x="2" y="7" width="14" height="70" fill="#32495a"/><rect x="20" y="14" width="17" height="63" fill="#866c54"/><rect x="41" y="9" width="8" height="68" fill="#58777e"/><rect x="54" y="18" width="18" height="59" fill="#a07760"/><rect x="76" y="8" width="12" height="69" fill="#425a65"/><rect x="92" y="15" width="14" height="62" fill="#626473"/><path d="M20 40h17M76 22h12M92 55h14" stroke="#e1bd84" stroke-width="2" opacity=".35"/></pattern>
+</defs>
+<rect width="1440" height="810" fill="url(#wall)"/>
+<path d="M0 580L710 485 1440 554V810H0Z" fill="url(#floor)"/><path d="M710 485L710 810M0 650L1440 700M0 738L1440 760" stroke="#b6c4ce" stroke-width="2" opacity=".11"/>
+<path d="M0 0H1440V72H0Z" fill="#0b1b2a"/><path d="M0 81L1440 65" stroke="#8fa3aa" opacity=".24" stroke-width="4"/>
+<!-- window and snowy university courtyard -->
+<rect x="88" y="125" width="535" height="372" rx="7" fill="#0a1728" stroke="#71838b" stroke-width="18"/>
+<rect x="108" y="145" width="495" height="333" fill="url(#sky)"/>
+<circle cx="463" cy="217" r="35" fill="#f2d1b3" opacity=".65"/>
+<path d="M110 393L163 350 222 372 280 333 345 362 401 325 490 358 603 306V479H110Z" fill="#142c3e"/>
+<path d="M120 370V280H234V360M249 368V259H377V383M383 362V290H511V396" fill="#233649" stroke="#728191" stroke-width="2"/>
+<rect x="128" y="286" width="96" height="70" fill="url(#windows)"/><rect x="258" y="270" width="108" height="106" fill="url(#windows)"/><rect x="391" y="296" width="110" height="100" fill="url(#windows)"/>
+<path d="M108 459q50-27 120-3t133 0 119 0 123-14v36H108" fill="#c8d3d7" opacity=".28"/>
+<path d="M350 145V478M108 315H603" stroke="#8295a4" stroke-width="12"/>
+<path d="M110 145h495v332H110" stroke="#b8d2e8" stroke-opacity=".2" stroke-width="3" fill="none"/>
+<!-- noticeboard -->
+<rect x="711" y="157" width="592" height="345" rx="11" fill="#554943" stroke="#957a63" stroke-width="16"/>
+<rect x="737" y="184" width="541" height="290" rx="4" fill="#253b3b"/>
+<text x="1004" y="244" font-size="29" letter-spacing="6" text-anchor="middle" font-family="Arial,sans-serif" fill="#d8e2d5" opacity=".82">ENGLISH QUEST</text>
+<path d="M816 297Q910 281 1000 300T1196 296" stroke="#d2b57c" opacity=".6" stroke-width="2" fill="none"/>
+<text x="805" y="347" font-size="23" font-family="Arial,sans-serif" fill="#cdd7d1" opacity=".83">1. Find the message.</text>
+<text x="805" y="390" font-size="23" font-family="Arial,sans-serif" fill="#cdd7d1" opacity=".83">2. Follow the clues.</text>
+<text x="805" y="431" font-size="23" font-family="Arial,sans-serif" fill="#ddbf8a" opacity=".93">3. Trust your team.</text>
+<!-- rays and lamp -->
+<path d="M420 155L116 594 776 601Z" fill="#d9d4cc" opacity=".035"/>
+<ellipse cx="1046" cy="686" rx="345" ry="90" fill="#b08c67" opacity=".1" filter="url(#blur)"/>
+<!-- main foreground desks -->
+<path d="M61 602L692 572 801 656 0 712Z" fill="url(#wood)" stroke="#8b7868" stroke-width="6"/>
+<path d="M0 712L801 656 795 689 0 760Z" fill="#2c323b"/>
+<path d="M76 699L84 790M701 695l25 96" stroke="#2e3039" stroke-width="24"/>
+<path d="M820 548L1328 540 1440 616 909 641Z" fill="#63514c" stroke="#917861" stroke-width="5"/>
+<path d="M909 640L1440 616V654L925 681Z" fill="#2a303b"/>
+<!-- note and phone -->
+<g transform="rotate(-9 414 611)"><rect x="330" y="585" width="187" height="110" rx="2" fill="#d3c6ac"/><path d="M351 609h143M351 626h129M351 644h141M351 662h90" stroke="#6d645c" stroke-width="3" opacity=".5"/><circle cx="472" cy="683" r="10" fill="#a56654"/></g>
+<g transform="rotate(7 1007 578)"><rect x="966" y="556" width="100" height="56" rx="5" fill="#0d1522" stroke="#6a7988" stroke-width="4"/><rect x="977" y="564" width="78" height="37" fill="#2f536a"/><path d="M982 570h53M982 582h39" stroke="#7fbacb" stroke-width="3"/></g>
+<!-- backpack -->
+<path d="M1117 552q0-65 54-66t64 58l22 115q-9 31-76 30-77-3-85-28z" fill="#1a3d4d" stroke="#4c6570" stroke-width="9"/><path d="M1127 566h111v58h-111z" fill="#264c56"/><path d="M1142 567v50M1215 567v50" stroke="#7b8e86" stroke-width="4"/>
+<!-- ceiling lights -->
+<path d="M385 0v70M1044 0v74" stroke="#a7b1b0" opacity=".3" stroke-width="4"/><ellipse cx="385" cy="83" rx="114" ry="17" fill="#e7c9a3" opacity=".28"/><ellipse cx="1044" cy="84" rx="125" ry="16" fill="#e7c9a3" opacity=".3"/>
+<ellipse cx="384" cy="84" rx="199" ry="124" fill="url(#glow)" opacity=".21"/>
+<rect width="1440" height="810" fill="url(#grain)"/>
+<g opacity=".9"><rect x="85" y="660" width="340" height="36" rx="5" fill="#172f3f" stroke="#9cb1ba"/><text x="97" y="683" fill="#e9d8b7" font-family="Arial,sans-serif" font-size="15" letter-spacing="1">ТЮМГУ · КОМАНДНЫЙ КВЕСТ</text></g></svg>

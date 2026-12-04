@@ -1,0 +1,2149 @@
+[
+  {
+    "id": "letter",
+    "unit": "Changes",
+    "lesson": "Living the Dream",
+    "skill": "Changes",
+    "objective": "Use used to to interpret the mysterious letter.",
+    "type": "choice",
+    "correctAnswer": [
+      "used to"
+    ],
+    "explanation": "Used to + infinitive = привычка или состояние в прошлом, которых сейчас нет.",
+    "hints": [
+      "Compare the past and the present. / Сравни прошлое и настоящее.",
+      "We say “I used to + verb” for past habits.",
+      "Correct phrase: I used to live…"
+    ]
+  },
+  {
+    "id": "board",
+    "unit": "Changes",
+    "lesson": "The Great Impostor",
+    "skill": "Changes",
+    "objective": "Use because to interpret the teacher’s message.",
+    "type": "choice",
+    "correctAnswer": [
+      "because"
+    ],
+    "explanation": "Because обозначает причину. So обозначает результат.",
+    "hints": [
+      "Think about the reason. / Найди причину.",
+      "“Because” answers “Why?”.",
+      "Answer: because."
+    ]
+  },
+  {
+    "id": "laptop",
+    "unit": "Changes",
+    "lesson": "Can You Tell Me?",
+    "skill": "Changes",
+    "objective": "Use Could you tell me… to interpret unlock the laptop.",
+    "type": "order",
+    "correctAnswer": "Could you tell me where the library is ?",
+    "explanation": "Вежливый косвенный вопрос: Could you tell me where the library is?",
+    "hints": [
+      "Start with “Could you…”.",
+      "Use “tell me where” and normal statement order.",
+      "Could you tell me where the library is?"
+    ]
+  },
+  {
+    "id": "bag",
+    "unit": "Team-building",
+    "lesson": "Team-building activities",
+    "skill": "Team-building",
+    "objective": "Use work together to interpret work as a team.",
+    "type": "match",
+    "correctAnswer": [
+      [
+        "share",
+        "ideas"
+      ],
+      [
+        "listen",
+        "carefully"
+      ],
+      [
+        "work",
+        "together"
+      ]
+    ],
+    "explanation": "Team work: share ideas, listen carefully, work together.",
+    "hints": [
+      "Think of common word combinations.",
+      "Share = ideas; listen = carefully.",
+      "Answers: share ideas, listen carefully, work together."
+    ]
+  },
+  {
+    "id": "photo",
+    "unit": "Team-building",
+    "lesson": "Team-building activities",
+    "skill": "Team-building",
+    "objective": "Use each other to interpret the team photograph.",
+    "type": "choice",
+    "correctAnswer": [
+      "Let’s help each other."
+    ],
+    "explanation": "Let’s help each other — хорошее предложение для совместной работы.",
+    "hints": [
+      "A good team supports everyone.",
+      "“Help each other” = помогать друг другу.",
+      "Answer: Let’s help each other."
+    ]
+  },
+  {
+    "id": "diary",
+    "unit": "Money",
+    "lesson": "Treasure Hunt",
+    "skill": "Money",
+    "objective": "Use who to interpret the forgotten diary.",
+    "type": "choice",
+    "correctAnswer": [
+      "who"
+    ],
+    "explanation": "Who соединяет предложение с описанием человека: the student who found the coin.",
+    "hints": [
+      "The missing word describes a person.",
+      "Use “who” for people.",
+      "Answer: who."
+    ]
+  },
+  {
+    "id": "receipt",
+    "unit": "Money",
+    "lesson": "Pay Me More!",
+    "skill": "Money",
+    "objective": "Use enough to interpret a strange receipt.",
+    "type": "choice",
+    "correctAnswer": [
+      "enough"
+    ],
+    "explanation": "Enough = достаточно. We do not have enough coins = монет недостаточно.",
+    "hints": [
+      "12 is less than 15.",
+      "Which word means “достаточно”?",
+      "Answer: enough."
+    ]
+  },
+  {
+    "id": "alex",
+    "unit": "Society",
+    "lesson": "Crime and punishment",
+    "skill": "Society",
+    "objective": "Use Could you…? to interpret interview alex.",
+    "type": "dialogue",
+    "correctAnswer": [
+      "Could you tell me what you saw, please?",
+      "You must tell me everything!"
+    ],
+    "explanation": "A polite request builds trust. The second phrase is grammatically possible, but rude. “Did you saw” is incorrect: Did you see…?",
+    "hints": [
+      "Think about polite questions.",
+      "Use “Could you… please?”",
+      "Best choice: Could you tell me what you saw, please?"
+    ]
+  },
+  {
+    "id": "shelf",
+    "unit": "Money",
+    "lesson": "Shopping",
+    "skill": "Money",
+    "objective": "Use How much is it? to interpret shopping english.",
+    "type": "match",
+    "correctAnswer": [
+      [
+        "How much",
+        "is it?"
+      ],
+      [
+        "Can I pay",
+        "by card?"
+      ],
+      [
+        "I’m just",
+        "looking, thanks."
+      ]
+    ],
+    "explanation": "Common shopping phrases: How much is it? Can I pay by card? I’m just looking, thanks.",
+    "hints": [
+      "Think about prices and payment.",
+      "“How much” goes with “is it?”.",
+      "Match: How much is it? / Can I pay by card? / I’m just looking, thanks."
+    ]
+  },
+  {
+    "id": "startup",
+    "unit": "Money",
+    "lesson": "Start-ups",
+    "skill": "Money",
+    "objective": "Use start-up to interpret the start-up card.",
+    "type": "choice",
+    "correctAnswer": [
+      "A new business"
+    ],
+    "explanation": "A start-up = новая компания или начинающий бизнес.",
+    "hints": [
+      "This word is about business.",
+      "A start-up is usually a new company.",
+      "Answer: A new business."
+    ]
+  },
+  {
+    "id": "green",
+    "unit": "Nature",
+    "lesson": "Green living",
+    "skill": "Nature",
+    "objective": "Use greener to interpret green living.",
+    "type": "choice",
+    "correctAnswer": [
+      "greener"
+    ],
+    "explanation": "Comparative: green → greener. The word “than” shows a comparison.",
+    "hints": [
+      "Look for “than”.",
+      "For short adjectives, add -er.",
+      "Answer: greener."
+    ]
+  },
+  {
+    "id": "city",
+    "unit": "Society",
+    "lesson": "Top cities",
+    "skill": "Society",
+    "objective": "Use river to interpret about tyumen.",
+    "type": "input",
+    "correctAnswer": [
+      "tura"
+    ],
+    "explanation": "The Tura River flows through Tyumen. / Река Тура протекает через Тюмень.",
+    "hints": [
+      "It is the name of a river in Tyumen.",
+      "It starts with T and ends with A.",
+      "Answer: Tura."
+    ]
+  },
+  {
+    "id": "voice",
+    "unit": "Society",
+    "lesson": "There’s a Problem",
+    "skill": "Society",
+    "objective": "Use There is a problem with… to interpret the riverside message.",
+    "type": "listen",
+    "correctAnswer": [
+      "The lights near the bridge"
+    ],
+    "explanation": "The speaker says: “There is a problem with the lights near the bridge.”",
+    "hints": [
+      "Listen to “There is a problem with…”.",
+      "Lights = освещение, фонари.",
+      "Answer: The lights near the bridge."
+    ]
+  },
+  {
+    "id": "timeline",
+    "unit": "Nature",
+    "lesson": "It Could Be because ...",
+    "skill": "Nature",
+    "objective": "Use timeline to interpret reconstruct the timeline.",
+    "type": "timeline",
+    "correctAnswer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "explanation": "18:00 → 18:15 → 19:00 → 19:30. The order helps explain what happened.",
+    "hints": [
+      "The earliest time is 18:00.",
+      "The order is 18:00, 18:15, 19:00, 19:30.",
+      "Alex entered → found a note → lights went out → new message."
+    ]
+  },
+  {
+    "id": "postcard",
+    "unit": "Nature",
+    "lesson": "Amazing places",
+    "skill": "Nature",
+    "objective": "Use embankment to interpret the city postcard.",
+    "type": "choice",
+    "correctAnswer": [
+      "It is a city with a beautiful river embankment."
+    ],
+    "explanation": "What is a place like? = Какое это место? В ответе нужно описание.",
+    "hints": [
+      "Describe the city.",
+      "The question is not “Do you like Tyumen?”.",
+      "Answer: It is a city with a beautiful river embankment."
+    ]
+  },
+  {
+    "id": "terminal",
+    "unit": "Technology",
+    "lesson": "Keeping in Touch",
+    "skill": "Technology",
+    "objective": "Use have sent to interpret secure terminal.",
+    "type": "choice",
+    "correctAnswer": [
+      "have"
+    ],
+    "explanation": "Present Perfect: I have + past participle. “Sent” = третья форма от send.",
+    "hints": [
+      "The verb form “sent” follows have/has.",
+      "For I, use have.",
+      "Answer: have."
+    ]
+  },
+  {
+    "id": "condition",
+    "unit": "Technology",
+    "lesson": "Make a Difference",
+    "skill": "Technology",
+    "objective": "Use If we… we will… to interpret make a difference.",
+    "type": "order",
+    "correctAnswer": "If we share the message , we will help Alex .",
+    "explanation": "First Conditional: If + Present Simple, will + verb. Здесь используется для возможной ситуации.",
+    "hints": [
+      "Start with “If we…”.",
+      "If we share the message, we will…",
+      "If we share the message, we will help Alex."
+    ]
+  },
+  {
+    "id": "report",
+    "unit": "Fame",
+    "lesson": "Caught on Film",
+    "skill": "Fame",
+    "objective": "Use said that… to interpret the video interview.",
+    "type": "choice",
+    "correctAnswer": [
+      "Alex said that he was in the library."
+    ],
+    "explanation": "Reported speech: I → he; am → was. Некоторые формы этой темы немного выше базового A2.",
+    "hints": [
+      "Who is “I” in Alex’s words?",
+      "Change “I” to “he” and “am” to “was”.",
+      "Answer: Alex said that he was in the library."
+    ]
+  },
+  {
+    "id": "finalboard",
+    "unit": "Technology",
+    "lesson": "Is TV Bad for Kids?",
+    "skill": "Technology",
+    "objective": "Use evidence to interpret the final deduction.",
+    "type": "choice",
+    "correctAnswer": [
+      "A student club added extra clues to a safe educational quest."
+    ],
+    "explanation": "All the clues show that a student club prepared an optional mystery game. This is a fictional, safe educational story.",
+    "hints": [
+      "Look at the system log and the interview.",
+      "No real crime happened. This is a learning game.",
+      "Answer: A student club added extra clues to the quest."
+    ]
+  },
+  {
+    "id": "server",
+    "unit": "Fame",
+    "lesson": "A Lucky Break",
+    "skill": "Fame",
+    "objective": "Use a lucky break to interpret a lucky break.",
+    "type": "choice",
+    "correctAnswer": [
+      "found"
+    ],
+    "explanation": "Second Conditional: If + Past Simple, would + verb. Это упражнение A2+; помощь доступна.",
+    "hints": [
+      "Look at “would”.",
+      "With “would”, use Past Simple after if.",
+      "Answer: found."
+    ]
+  },
+  {
+    "id": "route-0-0",
+    "unit": "Changes",
+    "lesson": "Living the Dream",
+    "skill": "Changes",
+    "objective": "Read two sources and identify a supported fact.",
+    "type": "choice",
+    "question": "Mira sent the invitation ___ the meeting.",
+    "options": [
+      "before",
+      "after",
+      "during"
+    ],
+    "correctAnswer": "before",
+    "explanation": "16:30 is before 17:00. Before = до.",
+    "hints": [
+      "Compare the context and the example.",
+      "16:30 is before 17:00. Before = до.",
+      "before"
+    ]
+  },
+  {
+    "id": "route-0-1",
+    "unit": "Changes",
+    "lesson": "Living the Dream",
+    "skill": "Changes",
+    "objective": "Read two sources and identify a supported fact.",
+    "type": "choice",
+    "question": "Where will the team meet?",
+    "options": [
+      "In the library",
+      "At a shop",
+      "On the bridge"
+    ],
+    "correctAnswer": "In the library",
+    "explanation": "Both records name the library. Оба источника указывают библиотеку.",
+    "hints": [
+      "Compare the context and the example.",
+      "Both records name the library. Оба источника указывают библиотеку.",
+      "In the library"
+    ]
+  },
+  {
+    "id": "deduction-0",
+    "unit": "Changes",
+    "lesson": "Living the Dream",
+    "skill": "Changes",
+    "objective": "Compare evidence and explain why a conclusion is supported.",
+    "type": "choice",
+    "question": "Which statement fits both records?",
+    "options": [
+      "The invitation was sent before the library meeting.",
+      "The club met before the invitation was sent.",
+      "The meeting was on the bridge."
+    ],
+    "correctAnswer": "The invitation was sent before the library meeting.",
+    "explanation": "The invitation is at 16:30; the meeting is at 17:00.",
+    "hints": [
+      "Compare the context and the example.",
+      "The invitation is at 16:30; the meeting is at 17:00.",
+      "The invitation was sent before the library meeting."
+    ]
+  },
+  {
+    "id": "side-0-0",
+    "unit": "Team-building",
+    "lesson": "Team-building activities",
+    "skill": "Team-building",
+    "objective": "Use English to help another student.",
+    "type": "choice",
+    "question": "Choose a helpful reply.",
+    "options": [
+      "Go upstairs and turn left.",
+      "I went there yesterday.",
+      "It costs two pounds."
+    ],
+    "correctAnswer": "Go upstairs and turn left.",
+    "explanation": "Give directions: go upstairs, then turn left.",
+    "hints": [
+      "Compare the context and the example.",
+      "Give directions: go upstairs, then turn left.",
+      "Go upstairs and turn left."
+    ]
+  },
+  {
+    "id": "side-0-1",
+    "unit": "Team-building",
+    "lesson": "Team-building activities",
+    "skill": "Team-building",
+    "objective": "Use English to help another student.",
+    "type": "choice",
+    "question": "Sam: “Thank you!” Choose a natural reply.",
+    "options": [
+      "You’re welcome.",
+      "How much is it?",
+      "I am lost."
+    ],
+    "correctAnswer": "You’re welcome.",
+    "explanation": "You’re welcome is a polite reply to thank you.",
+    "hints": [
+      "Compare the context and the example.",
+      "You’re welcome is a polite reply to thank you.",
+      "You’re welcome."
+    ]
+  },
+  {
+    "id": "route-1-0",
+    "unit": "Money",
+    "lesson": "Treasure Hunt",
+    "skill": "Money",
+    "objective": "Read two sources and identify a supported fact.",
+    "type": "choice",
+    "question": "What happened first?",
+    "options": [
+      "Someone bought batteries.",
+      "Alex returned the book.",
+      "Alex entered the library."
+    ],
+    "correctAnswer": "Someone bought batteries.",
+    "explanation": "17:40 comes before 18:00 and 18:15.",
+    "hints": [
+      "Compare the context and the example.",
+      "17:40 comes before 18:00 and 18:15.",
+      "Someone bought batteries."
+    ]
+  },
+  {
+    "id": "route-1-1",
+    "unit": "Money",
+    "lesson": "Treasure Hunt",
+    "skill": "Money",
+    "objective": "Read two sources and identify a supported fact.",
+    "type": "choice",
+    "question": "The book ___ returned at 18:15.",
+    "options": [
+      "was",
+      "were",
+      "did"
+    ],
+    "correctAnswer": "was",
+    "explanation": "Past passive: the book was returned. Был возвращён.",
+    "hints": [
+      "Compare the context and the example.",
+      "Past passive: the book was returned. Был возвращён.",
+      "was"
+    ]
+  },
+  {
+    "id": "deduction-1",
+    "unit": "Money",
+    "lesson": "Treasure Hunt",
+    "skill": "Money",
+    "objective": "Compare evidence and explain why a conclusion is supported.",
+    "type": "choice",
+    "question": "A note says “Alex bought batteries at 18:10”. What contradicts it?",
+    "options": [
+      "The receipt says 17:40.",
+      "The library has books.",
+      "Alex is a student."
+    ],
+    "correctAnswer": "The receipt says 17:40.",
+    "explanation": "A dated receipt gives a different time. Compare facts before blaming a person.",
+    "hints": [
+      "Compare the context and the example.",
+      "A dated receipt gives a different time. Compare facts before blaming a person.",
+      "The receipt says 17:40."
+    ]
+  },
+  {
+    "id": "side-1-0",
+    "unit": "Money",
+    "lesson": "Shopping",
+    "skill": "Money",
+    "objective": "Use English to help another student.",
+    "type": "choice",
+    "question": "Ask politely for a library card.",
+    "options": [
+      "Could I have a library card, please?",
+      "Give card now!",
+      "Where you card?"
+    ],
+    "correctAnswer": "Could I have a library card, please?",
+    "explanation": "Could I have …, please? is a polite request.",
+    "hints": [
+      "Compare the context and the example.",
+      "Could I have …, please? is a polite request.",
+      "Could I have a library card, please?"
+    ]
+  },
+  {
+    "id": "side-1-1",
+    "unit": "Money",
+    "lesson": "Shopping",
+    "skill": "Money",
+    "objective": "Use English to help another student.",
+    "type": "choice",
+    "question": "The notebook costs £3. Sam has £5. He has ___ money.",
+    "options": [
+      "enough",
+      "too many",
+      "many enough"
+    ],
+    "correctAnswer": "enough",
+    "explanation": "£5 is enough to pay £3.",
+    "hints": [
+      "Compare the context and the example.",
+      "£5 is enough to pay £3.",
+      "enough"
+    ]
+  },
+  {
+    "id": "route-2-0",
+    "unit": "Nature",
+    "lesson": "Green living",
+    "skill": "Nature",
+    "objective": "Read two sources and identify a supported fact.",
+    "type": "choice",
+    "question": "What can the witness confirm?",
+    "options": [
+      "A blue backpack was there at 19:00.",
+      "Alex sent every message.",
+      "The teacher broke the lights."
+    ],
+    "correctAnswer": "A blue backpack was there at 19:00.",
+    "explanation": "The witness saw a bag, not the sender of a message.",
+    "hints": [
+      "Compare the context and the example.",
+      "The witness saw a bag, not the sender of a message.",
+      "A blue backpack was there at 19:00."
+    ]
+  },
+  {
+    "id": "route-2-1",
+    "unit": "Nature",
+    "lesson": "Green living",
+    "skill": "Nature",
+    "objective": "Read two sources and identify a supported fact.",
+    "type": "choice",
+    "question": "The message came ___ the lights went out.",
+    "options": [
+      "after",
+      "before",
+      "at the same time as"
+    ],
+    "correctAnswer": "after",
+    "explanation": "19:30 is after 19:00.",
+    "hints": [
+      "Compare the context and the example.",
+      "19:30 is after 19:00.",
+      "after"
+    ]
+  },
+  {
+    "id": "deduction-2",
+    "unit": "Nature",
+    "lesson": "Green living",
+    "skill": "Nature",
+    "objective": "Compare evidence and explain why a conclusion is supported.",
+    "type": "choice",
+    "question": "Why is “the blue bag proves Alex sent Echo” a weak conclusion?",
+    "options": [
+      "A bag does not identify the sender.",
+      "Blue bags are always empty.",
+      "Echo was sent before 19:00."
+    ],
+    "correctAnswer": "A bag does not identify the sender.",
+    "explanation": "An observation is not proof of who sent a message. We need the system log.",
+    "hints": [
+      "Compare the context and the example.",
+      "An observation is not proof of who sent a message. We need the system log.",
+      "A bag does not identify the sender."
+    ]
+  },
+  {
+    "id": "side-2-0",
+    "unit": "Nature",
+    "lesson": "Green Living",
+    "skill": "Nature",
+    "objective": "Use English to help another student.",
+    "type": "choice",
+    "question": "Complete: “Please put the bottles in the ___ bin.”",
+    "options": [
+      "recycling",
+      "sleeping",
+      "shopping"
+    ],
+    "correctAnswer": "recycling",
+    "explanation": "A recycling bin is for materials that can be used again.",
+    "hints": [
+      "Compare the context and the example.",
+      "A recycling bin is for materials that can be used again.",
+      "recycling"
+    ]
+  },
+  {
+    "id": "side-2-1",
+    "unit": "Nature",
+    "lesson": "Green Living",
+    "skill": "Nature",
+    "objective": "Use English to help another student.",
+    "type": "choice",
+    "question": "Which plan is greener?",
+    "options": [
+      "Walk together and take reusable bottles.",
+      "Drive alone for two minutes.",
+      "Leave rubbish by the river."
+    ],
+    "correctAnswer": "Walk together and take reusable bottles.",
+    "explanation": "Walking and reusable bottles reduce waste.",
+    "hints": [
+      "Compare the context and the example.",
+      "Walking and reusable bottles reduce waste.",
+      "Walk together and take reusable bottles."
+    ]
+  },
+  {
+    "id": "route-3-0",
+    "unit": "Technology",
+    "lesson": "Keeping in Touch",
+    "skill": "Technology",
+    "objective": "Read two sources and identify a supported fact.",
+    "type": "choice",
+    "question": "Who sent the extra messages?",
+    "options": [
+      "A student-club bot",
+      "The teacher’s personal account",
+      "A real criminal"
+    ],
+    "correctAnswer": "A student-club bot",
+    "explanation": "The system log names the Midnight educational bot.",
+    "hints": [
+      "Compare the context and the example.",
+      "The system log names the Midnight educational bot.",
+      "A student-club bot"
+    ]
+  },
+  {
+    "id": "route-3-1",
+    "unit": "Technology",
+    "lesson": "Keeping in Touch",
+    "skill": "Technology",
+    "objective": "Read two sources and identify a supported fact.",
+    "type": "choice",
+    "question": "Choose the supported conclusion.",
+    "options": [
+      "The club has added a safe bonus story.",
+      "The teacher has lost money.",
+      "The city is in danger."
+    ],
+    "correctAnswer": "The club has added a safe bonus story.",
+    "explanation": "Have/has + past participle: the club has added extra clues.",
+    "hints": [
+      "Compare the context and the example.",
+      "Have/has + past participle: the club has added extra clues.",
+      "The club has added a safe bonus story."
+    ]
+  },
+  {
+    "id": "deduction-3",
+    "unit": "Technology",
+    "lesson": "Keeping in Touch",
+    "skill": "Technology",
+    "objective": "Compare evidence and explain why a conclusion is supported.",
+    "type": "choice",
+    "question": "Complete the evidence explanation: “The log shows the bot, ___ the page explains the game.”",
+    "options": [
+      "and",
+      "but nobody",
+      "because of"
+    ],
+    "correctAnswer": "and",
+    "explanation": "And joins two supporting facts. The log and the page agree.",
+    "hints": [
+      "Compare the context and the example.",
+      "And joins two supporting facts. The log and the page agree.",
+      "and"
+    ]
+  },
+  {
+    "id": "side-3-0",
+    "unit": "Technology",
+    "lesson": "I Totally Disagree",
+    "skill": "Technology",
+    "objective": "Use English to help another student.",
+    "type": "choice",
+    "question": "Choose a respectful reply.",
+    "options": [
+      "I see your point. Let’s check permission first.",
+      "You never understand anything.",
+      "Publish everyone’s private messages."
+    ],
+    "correctAnswer": "I see your point. Let’s check permission first.",
+    "explanation": "I see your point recognises another person’s opinion.",
+    "hints": [
+      "Compare the context and the example.",
+      "I see your point recognises another person’s opinion.",
+      "I see your point. Let’s check permission first."
+    ]
+  },
+  {
+    "id": "side-3-1",
+    "unit": "Technology",
+    "lesson": "I Totally Disagree",
+    "skill": "Technology",
+    "objective": "Use English to help another student.",
+    "type": "choice",
+    "question": "If we ask first, we ___ respect everyone’s choice.",
+    "options": [
+      "will",
+      "did",
+      "was"
+    ],
+    "correctAnswer": "will",
+    "explanation": "If + present, will + verb describes a possible result.",
+    "hints": [
+      "Compare the context and the example.",
+      "If + present, will + verb describes a possible result.",
+      "will"
+    ]
+  },
+  {
+    "id": "practice-Changes-0",
+    "unit": "Changes",
+    "lesson": "Living the Dream",
+    "skill": "Changes",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "When I was younger, I ___ play football.",
+    "options": [
+      "used to",
+      "will",
+      "am"
+    ],
+    "correctAnswer": "used to",
+    "explanation": "Used to + verb: past habit.",
+    "hints": [
+      "Compare the context and the example.",
+      "Used to + verb: past habit.",
+      "used to"
+    ]
+  },
+  {
+    "id": "practice-Changes-1",
+    "unit": "Changes",
+    "lesson": "Living the Dream",
+    "skill": "Changes",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "Mira stayed home ___ she was tired.",
+    "options": [
+      "because",
+      "so",
+      "after"
+    ],
+    "correctAnswer": "because",
+    "explanation": "Because shows a reason.",
+    "hints": [
+      "Compare the context and the example.",
+      "Because shows a reason.",
+      "because"
+    ]
+  },
+  {
+    "id": "practice-Changes-2",
+    "unit": "Changes",
+    "lesson": "Living the Dream",
+    "skill": "Changes",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "___ you tell me where the library is?",
+    "options": [
+      "Could",
+      "Did",
+      "Is"
+    ],
+    "correctAnswer": "Could",
+    "explanation": "Could you tell me...? is a polite request.",
+    "hints": [
+      "Compare the context and the example.",
+      "Could you tell me...? is a polite request.",
+      "Could"
+    ]
+  },
+  {
+    "id": "practice-Money-0",
+    "unit": "Money",
+    "lesson": "Treasure Hunt",
+    "skill": "Money",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "This is the student ___ found the coin.",
+    "options": [
+      "who",
+      "when",
+      "where"
+    ],
+    "correctAnswer": "who",
+    "explanation": "Who describes a person.",
+    "hints": [
+      "Compare the context and the example.",
+      "Who describes a person.",
+      "who"
+    ]
+  },
+  {
+    "id": "practice-Money-1",
+    "unit": "Money",
+    "lesson": "Treasure Hunt",
+    "skill": "Money",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "We need more money. We do not have ___.",
+    "options": [
+      "enough",
+      "too many",
+      "few"
+    ],
+    "correctAnswer": "enough",
+    "explanation": "Enough = sufficient.",
+    "hints": [
+      "Compare the context and the example.",
+      "Enough = sufficient.",
+      "enough"
+    ]
+  },
+  {
+    "id": "practice-Money-2",
+    "unit": "Money",
+    "lesson": "Treasure Hunt",
+    "skill": "Money",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "___ is the ticket?",
+    "options": [
+      "How much",
+      "How many",
+      "How old"
+    ],
+    "correctAnswer": "How much",
+    "explanation": "How much asks about a price.",
+    "hints": [
+      "Compare the context and the example.",
+      "How much asks about a price.",
+      "How much"
+    ]
+  },
+  {
+    "id": "practice-Nature-0",
+    "unit": "Nature",
+    "lesson": "Green living",
+    "skill": "Nature",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "The Tura is ___ than this small stream.",
+    "options": [
+      "wider",
+      "widest",
+      "wide"
+    ],
+    "correctAnswer": "wider",
+    "explanation": "Use comparative + than.",
+    "hints": [
+      "Compare the context and the example.",
+      "Use comparative + than.",
+      "wider"
+    ]
+  },
+  {
+    "id": "practice-Nature-1",
+    "unit": "Nature",
+    "lesson": "Green living",
+    "skill": "Nature",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "There is ___ old bridge near the park.",
+    "options": [
+      "an",
+      "a",
+      "—"
+    ],
+    "correctAnswer": "an",
+    "explanation": "An before a vowel sound.",
+    "hints": [
+      "Compare the context and the example.",
+      "An before a vowel sound.",
+      "an"
+    ]
+  },
+  {
+    "id": "practice-Nature-2",
+    "unit": "Nature",
+    "lesson": "Green living",
+    "skill": "Nature",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "The ground is wet. It ___ be because of the rain.",
+    "options": [
+      "could",
+      "has",
+      "will to"
+    ],
+    "correctAnswer": "could",
+    "explanation": "Could be expresses a possibility.",
+    "hints": [
+      "Compare the context and the example.",
+      "Could be expresses a possibility.",
+      "could"
+    ]
+  },
+  {
+    "id": "practice-Society-0",
+    "unit": "Society",
+    "lesson": "Top cities",
+    "skill": "Society",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "This photo ___ taken yesterday.",
+    "options": [
+      "was",
+      "were",
+      "is going"
+    ],
+    "correctAnswer": "was",
+    "explanation": "Past passive: was taken.",
+    "hints": [
+      "Compare the context and the example.",
+      "Past passive: was taken.",
+      "was"
+    ]
+  },
+  {
+    "id": "practice-Society-1",
+    "unit": "Society",
+    "lesson": "Top cities",
+    "skill": "Society",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "I have a problem ___ my phone.",
+    "options": [
+      "with",
+      "to",
+      "at"
+    ],
+    "correctAnswer": "with",
+    "explanation": "Have a problem with something.",
+    "hints": [
+      "Compare the context and the example.",
+      "Have a problem with something.",
+      "with"
+    ]
+  },
+  {
+    "id": "practice-Society-2",
+    "unit": "Society",
+    "lesson": "Top cities",
+    "skill": "Society",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "Could you ___ me, please?",
+    "options": [
+      "help",
+      "helps",
+      "helped"
+    ],
+    "correctAnswer": "help",
+    "explanation": "Could + base verb.",
+    "hints": [
+      "Compare the context and the example.",
+      "Could + base verb.",
+      "help"
+    ]
+  },
+  {
+    "id": "practice-Technology-0",
+    "unit": "Technology",
+    "lesson": "Keeping in Touch",
+    "skill": "Technology",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "I ___ sent the email.",
+    "options": [
+      "have",
+      "am",
+      "did"
+    ],
+    "correctAnswer": "have",
+    "explanation": "Present Perfect: have sent.",
+    "hints": [
+      "Compare the context and the example.",
+      "Present Perfect: have sent.",
+      "have"
+    ]
+  },
+  {
+    "id": "practice-Technology-1",
+    "unit": "Technology",
+    "lesson": "Keeping in Touch",
+    "skill": "Technology",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "If we find the file, we ___ tell the teacher.",
+    "options": [
+      "will",
+      "would",
+      "are"
+    ],
+    "correctAnswer": "will",
+    "explanation": "First conditional: if + present, will.",
+    "hints": [
+      "Compare the context and the example.",
+      "First conditional: if + present, will.",
+      "will"
+    ]
+  },
+  {
+    "id": "practice-Technology-2",
+    "unit": "Technology",
+    "lesson": "Keeping in Touch",
+    "skill": "Technology",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "I disagree, ___ I understand your idea.",
+    "options": [
+      "but",
+      "because of",
+      "so that"
+    ],
+    "correctAnswer": "but",
+    "explanation": "But contrasts two ideas.",
+    "hints": [
+      "Compare the context and the example.",
+      "But contrasts two ideas.",
+      "but"
+    ]
+  },
+  {
+    "id": "practice-Fame-0",
+    "unit": "Fame",
+    "lesson": "Caught on Film",
+    "skill": "Fame",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "He said that he ___ happy.",
+    "options": [
+      "was",
+      "am",
+      "are"
+    ],
+    "correctAnswer": "was",
+    "explanation": "Am → was in reported speech.",
+    "hints": [
+      "Compare the context and the example.",
+      "Am → was in reported speech.",
+      "was"
+    ]
+  },
+  {
+    "id": "practice-Fame-1",
+    "unit": "Fame",
+    "lesson": "Caught on Film",
+    "skill": "Fame",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "Could you ___ me a favour?",
+    "options": [
+      "do",
+      "did",
+      "done"
+    ],
+    "correctAnswer": "do",
+    "explanation": "Could + base verb.",
+    "hints": [
+      "Compare the context and the example.",
+      "Could + base verb.",
+      "do"
+    ]
+  },
+  {
+    "id": "practice-Fame-2",
+    "unit": "Fame",
+    "lesson": "Caught on Film",
+    "skill": "Fame",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "If I had time, I ___ watch this film.",
+    "options": [
+      "would",
+      "will",
+      "am"
+    ],
+    "correctAnswer": "would",
+    "explanation": "Second conditional: would + verb.",
+    "hints": [
+      "Compare the context and the example.",
+      "Second conditional: would + verb.",
+      "would"
+    ]
+  },
+  {
+    "id": "practice-Team-building-0",
+    "unit": "Team-building",
+    "lesson": "Team-building activities",
+    "skill": "Team-building",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "Good teams ___ ideas.",
+    "options": [
+      "share",
+      "shares",
+      "shareds"
+    ],
+    "correctAnswer": "share",
+    "explanation": "Teams (plural) share.",
+    "hints": [
+      "Compare the context and the example.",
+      "Teams (plural) share.",
+      "share"
+    ]
+  },
+  {
+    "id": "practice-Team-building-1",
+    "unit": "Team-building",
+    "lesson": "Team-building activities",
+    "skill": "Team-building",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "We should listen ___ others.",
+    "options": [
+      "to",
+      "at",
+      "in"
+    ],
+    "correctAnswer": "to",
+    "explanation": "Listen to someone.",
+    "hints": [
+      "Compare the context and the example.",
+      "Listen to someone.",
+      "to"
+    ]
+  },
+  {
+    "id": "practice-Team-building-2",
+    "unit": "Team-building",
+    "lesson": "Team-building activities",
+    "skill": "Team-building",
+    "objective": "Practise a language structure with a short example.",
+    "type": "choice",
+    "question": "Let’s work ___.",
+    "options": [
+      "together",
+      "yesterday",
+      "alone always"
+    ],
+    "correctAnswer": "together",
+    "explanation": "Work together.",
+    "hints": [
+      "Compare the context and the example.",
+      "Work together.",
+      "together"
+    ]
+  },
+  {
+    "id": "revision-0",
+    "unit": "Nature",
+    "lesson": "Into the Wild",
+    "skill": "Nature",
+    "objective": "Revise a semester topic in an original context.",
+    "type": "choice",
+    "question": "We saw ___ animal near the forest.",
+    "options": [
+      "an",
+      "a",
+      "the"
+    ],
+    "correctAnswer": "an",
+    "explanation": "An перед гласным звуком в animal.",
+    "hints": [
+      "Compare the context and the example.",
+      "An перед гласным звуком в animal.",
+      "an"
+    ]
+  },
+  {
+    "id": "revision-1",
+    "unit": "Nature",
+    "lesson": "It Could Be because ...",
+    "skill": "Nature",
+    "objective": "Revise a semester topic in an original context.",
+    "type": "choice",
+    "question": "The road is wet. It ___ be because of the rain.",
+    "options": [
+      "could",
+      "does",
+      "is"
+    ],
+    "correctAnswer": "could",
+    "explanation": "Could be = возможно; это предположение.",
+    "hints": [
+      "Compare the context and the example.",
+      "Could be = возможно; это предположение.",
+      "could"
+    ]
+  },
+  {
+    "id": "revision-2",
+    "unit": "Society",
+    "lesson": "Mary’s Meals",
+    "skill": "Society",
+    "objective": "Revise a semester topic in an original context.",
+    "type": "choice",
+    "question": "A charity is an organisation that ___.",
+    "options": [
+      "helps people",
+      "sells only video games",
+      "makes rivers"
+    ],
+    "correctAnswer": "helps people",
+    "explanation": "Charity — благотворительная организация.",
+    "hints": [
+      "Compare the context and the example.",
+      "Charity — благотворительная организация.",
+      "helps people"
+    ]
+  },
+  {
+    "id": "revision-3",
+    "unit": "Technology",
+    "lesson": "I Totally Disagree",
+    "skill": "Technology",
+    "objective": "Revise a semester topic in an original context.",
+    "type": "choice",
+    "question": "How can you disagree politely?",
+    "options": [
+      "I don’t think so.",
+      "You are stupid.",
+      "Never speak again."
+    ],
+    "correctAnswer": "I don’t think so.",
+    "explanation": "I don’t think so — вежливое несогласие.",
+    "hints": [
+      "Compare the context and the example.",
+      "I don’t think so — вежливое несогласие.",
+      "I don’t think so."
+    ]
+  },
+  {
+    "id": "revision-4",
+    "unit": "Technology",
+    "lesson": "Is TV Bad for Kids?",
+    "skill": "Technology",
+    "objective": "Revise a semester topic in an original context.",
+    "type": "choice",
+    "question": "Which is an opinion?",
+    "options": [
+      "I think children should watch less TV.",
+      "My desk is at school.",
+      "Two books yesterday."
+    ],
+    "correctAnswer": "I think children should watch less TV.",
+    "explanation": "I think… — выражение мнения.",
+    "hints": [
+      "Compare the context and the example.",
+      "I think… — выражение мнения.",
+      "I think children should watch less TV."
+    ]
+  },
+  {
+    "id": "revision-5",
+    "unit": "Fame",
+    "lesson": "What Can I Do for You?",
+    "skill": "Fame",
+    "objective": "Revise a semester topic in an original context.",
+    "type": "choice",
+    "question": "How can you ask for help politely?",
+    "options": [
+      "Could you help me, please?",
+      "You help me now!",
+      "Help yesterday."
+    ],
+    "correctAnswer": "Could you help me, please?",
+    "explanation": "Could you… please? — вежливая просьба.",
+    "hints": [
+      "Compare the context and the example.",
+      "Could you… please? — вежливая просьба.",
+      "Could you help me, please?"
+    ]
+  },
+  {
+    "id": "revision-6",
+    "unit": "Fame",
+    "lesson": "Billion Dollar Man",
+    "skill": "Fame",
+    "objective": "Revise a semester topic in an original context.",
+    "type": "choice",
+    "question": "Which sentence describes an ambition?",
+    "options": [
+      "I want to become a film director.",
+      "Tomorrow is yesterday.",
+      "A phone is a river."
+    ],
+    "correctAnswer": "I want to become a film director.",
+    "explanation": "I want to become… — рассказываем о цели.",
+    "hints": [
+      "Compare the context and the example.",
+      "I want to become… — рассказываем о цели.",
+      "I want to become a film director."
+    ]
+  },
+  {
+    "id": "revision-7",
+    "unit": "Money",
+    "lesson": "Start-ups",
+    "skill": "Money",
+    "objective": "Revise a semester topic in an original context.",
+    "type": "choice",
+    "question": "A start-up is usually ___.",
+    "options": [
+      "a new company",
+      "a river",
+      "a holiday"
+    ],
+    "correctAnswer": "a new company",
+    "explanation": "A start-up — новый бизнес.",
+    "hints": [
+      "Compare the context and the example.",
+      "A start-up — новый бизнес.",
+      "a new company"
+    ]
+  },
+  {
+    "id": "revision-8",
+    "unit": "Revision",
+    "lesson": "Revision Lesson · Extra Reading",
+    "skill": "Revision",
+    "objective": "Revise a semester topic in an original context.",
+    "type": "choice",
+    "question": "“Tom went to the library after class.” Where did Tom go?",
+    "options": [
+      "To the library",
+      "To the bridge",
+      "To a shop"
+    ],
+    "correctAnswer": "To the library",
+    "explanation": "Tom went to the library.",
+    "hints": [
+      "Compare the context and the example.",
+      "Tom went to the library.",
+      "To the library"
+    ]
+  },
+  {
+    "id": "pre-0",
+    "unit": "Changes",
+    "lesson": "Living the Dream",
+    "skill": "Changes",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "I ___ live in a small town.",
+    "options": [
+      "used to",
+      "am used",
+      "use"
+    ],
+    "correctAnswer": "used to",
+    "explanation": "Used to describes a past habit.",
+    "hints": [
+      "Compare the context and the example.",
+      "Used to describes a past habit.",
+      "used to"
+    ]
+  },
+  {
+    "id": "pre-1",
+    "unit": "Money",
+    "lesson": "Treasure Hunt",
+    "skill": "Money",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "We have only two tickets. We need three. We do not have ___ tickets.",
+    "options": [
+      "enough",
+      "too many",
+      "many"
+    ],
+    "correctAnswer": "enough",
+    "explanation": "Enough means sufficient.",
+    "hints": [
+      "Compare the context and the example.",
+      "Enough means sufficient.",
+      "enough"
+    ]
+  },
+  {
+    "id": "pre-2",
+    "unit": "Nature",
+    "lesson": "Green living",
+    "skill": "Nature",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "This park is ___ than that park.",
+    "options": [
+      "greener",
+      "greenest",
+      "green"
+    ],
+    "correctAnswer": "greener",
+    "explanation": "Use -er + than for a comparison.",
+    "hints": [
+      "Compare the context and the example.",
+      "Use -er + than for a comparison.",
+      "greener"
+    ]
+  },
+  {
+    "id": "pre-3",
+    "unit": "Society",
+    "lesson": "Top cities",
+    "skill": "Society",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "The old book ___ found yesterday.",
+    "options": [
+      "was",
+      "is",
+      "were"
+    ],
+    "correctAnswer": "was",
+    "explanation": "Past passive: was + past participle.",
+    "hints": [
+      "Compare the context and the example.",
+      "Past passive: was + past participle.",
+      "was"
+    ]
+  },
+  {
+    "id": "pre-4",
+    "unit": "Technology",
+    "lesson": "Keeping in Touch",
+    "skill": "Technology",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "I ___ just sent a message.",
+    "options": [
+      "have",
+      "was",
+      "did"
+    ],
+    "correctAnswer": "have",
+    "explanation": "Have + past participle makes Present Perfect.",
+    "hints": [
+      "Compare the context and the example.",
+      "Have + past participle makes Present Perfect.",
+      "have"
+    ]
+  },
+  {
+    "id": "pre-5",
+    "unit": "Fame",
+    "lesson": "Caught on Film",
+    "skill": "Fame",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "She said that she ___ happy.",
+    "options": [
+      "was",
+      "are",
+      "be"
+    ],
+    "correctAnswer": "was",
+    "explanation": "Reported speech can change am/is to was.",
+    "hints": [
+      "Compare the context and the example.",
+      "Reported speech can change am/is to was.",
+      "was"
+    ]
+  },
+  {
+    "id": "pre-6",
+    "unit": "Team-building",
+    "lesson": "Team-building activities",
+    "skill": "Team-building",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "Your partner is lost. What do you say?",
+    "options": [
+      "Let’s look at the map together.",
+      "Go away.",
+      "I was a map."
+    ],
+    "correctAnswer": "Let’s look at the map together.",
+    "explanation": "Let’s + verb makes a suggestion.",
+    "hints": [
+      "Compare the context and the example.",
+      "Let’s + verb makes a suggestion.",
+      "Let’s look at the map together."
+    ]
+  },
+  {
+    "id": "pre-7",
+    "unit": "Team-building",
+    "lesson": "Team-building activities",
+    "skill": "Team-building",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "A good team should ___ ideas.",
+    "options": [
+      "share",
+      "lose",
+      "break"
+    ],
+    "correctAnswer": "share",
+    "explanation": "Share ideas = обмениваться идеями.",
+    "hints": [
+      "Compare the context and the example.",
+      "Share ideas = обмениваться идеями.",
+      "share"
+    ]
+  },
+  {
+    "id": "pre-8",
+    "unit": "Changes",
+    "lesson": "Living the Dream",
+    "skill": "Changes",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "Choose a polite question.",
+    "options": [
+      "Could you tell me where the lab is?",
+      "Where the lab it?",
+      "Tell where lab!"
+    ],
+    "correctAnswer": "Could you tell me where the lab is?",
+    "explanation": "After where, use statement word order.",
+    "hints": [
+      "Compare the context and the example.",
+      "After where, use statement word order.",
+      "Could you tell me where the lab is?"
+    ]
+  },
+  {
+    "id": "pre-9",
+    "unit": "Money",
+    "lesson": "Treasure Hunt",
+    "skill": "Money",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "This is the student ___ found the coin.",
+    "options": [
+      "who",
+      "where",
+      "when"
+    ],
+    "correctAnswer": "who",
+    "explanation": "Who describes a person.",
+    "hints": [
+      "Compare the context and the example.",
+      "Who describes a person.",
+      "who"
+    ]
+  },
+  {
+    "id": "pre-10",
+    "unit": "Nature",
+    "lesson": "Green living",
+    "skill": "Nature",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "Take a reusable bottle to ___ waste.",
+    "options": [
+      "reduce",
+      "invite",
+      "borrow"
+    ],
+    "correctAnswer": "reduce",
+    "explanation": "Reduce waste = уменьшать отходы.",
+    "hints": [
+      "Compare the context and the example.",
+      "Reduce waste = уменьшать отходы.",
+      "reduce"
+    ]
+  },
+  {
+    "id": "pre-11",
+    "unit": "Society",
+    "lesson": "Top cities",
+    "skill": "Society",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "You need help. Choose a request.",
+    "options": [
+      "Could you help me, please?",
+      "You help yesterday?",
+      "Must me help."
+    ],
+    "correctAnswer": "Could you help me, please?",
+    "explanation": "Could you …, please? is polite.",
+    "hints": [
+      "Compare the context and the example.",
+      "Could you …, please? is polite.",
+      "Could you help me, please?"
+    ]
+  },
+  {
+    "id": "pre-12",
+    "unit": "Technology",
+    "lesson": "Keeping in Touch",
+    "skill": "Technology",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "If we save the file, we ___ find it later.",
+    "options": [
+      "will",
+      "did",
+      "was"
+    ],
+    "correctAnswer": "will",
+    "explanation": "If + present, will + verb.",
+    "hints": [
+      "Compare the context and the example.",
+      "If + present, will + verb.",
+      "will"
+    ]
+  },
+  {
+    "id": "pre-13",
+    "unit": "Fame",
+    "lesson": "Caught on Film",
+    "skill": "Fame",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "“I am ready,” Mira said. Mira said that ___ was ready.",
+    "options": [
+      "she",
+      "I",
+      "they"
+    ],
+    "correctAnswer": "she",
+    "explanation": "Mira refers to herself, so use she.",
+    "hints": [
+      "Compare the context and the example.",
+      "Mira refers to herself, so use she.",
+      "she"
+    ]
+  },
+  {
+    "id": "post-0",
+    "unit": "Changes",
+    "lesson": "Living the Dream",
+    "skill": "Changes",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "We ___ play together after school.",
+    "options": [
+      "used to",
+      "using",
+      "was"
+    ],
+    "correctAnswer": "used to",
+    "explanation": "Used to + base verb describes a past habit.",
+    "hints": [
+      "Compare the context and the example.",
+      "Used to + base verb describes a past habit.",
+      "used to"
+    ]
+  },
+  {
+    "id": "post-1",
+    "unit": "Money",
+    "lesson": "Treasure Hunt",
+    "skill": "Money",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "There is not ___ time to buy another ticket.",
+    "options": [
+      "enough",
+      "many",
+      "too many"
+    ],
+    "correctAnswer": "enough",
+    "explanation": "Enough can be used with uncountable nouns.",
+    "hints": [
+      "Compare the context and the example.",
+      "Enough can be used with uncountable nouns.",
+      "enough"
+    ]
+  },
+  {
+    "id": "post-2",
+    "unit": "Nature",
+    "lesson": "Green living",
+    "skill": "Nature",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "The river is ___ than the small stream.",
+    "options": [
+      "wider",
+      "widest",
+      "wide"
+    ],
+    "correctAnswer": "wider",
+    "explanation": "Comparative adjective + than.",
+    "hints": [
+      "Compare the context and the example.",
+      "Comparative adjective + than.",
+      "wider"
+    ]
+  },
+  {
+    "id": "post-3",
+    "unit": "Society",
+    "lesson": "Top cities",
+    "skill": "Society",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "These photos ___ taken in Tyumen.",
+    "options": [
+      "were",
+      "was",
+      "did"
+    ],
+    "correctAnswer": "were",
+    "explanation": "Past passive with plural photos: were taken.",
+    "hints": [
+      "Compare the context and the example.",
+      "Past passive with plural photos: were taken.",
+      "were"
+    ]
+  },
+  {
+    "id": "post-4",
+    "unit": "Technology",
+    "lesson": "Keeping in Touch",
+    "skill": "Technology",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "Mira ___ already checked the file.",
+    "options": [
+      "has",
+      "have",
+      "is"
+    ],
+    "correctAnswer": "has",
+    "explanation": "Has + past participle with she/he/Mira.",
+    "hints": [
+      "Compare the context and the example.",
+      "Has + past participle with she/he/Mira.",
+      "has"
+    ]
+  },
+  {
+    "id": "post-5",
+    "unit": "Fame",
+    "lesson": "Caught on Film",
+    "skill": "Fame",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "Alex said that he ___ in the library.",
+    "options": [
+      "was",
+      "am",
+      "are"
+    ],
+    "correctAnswer": "was",
+    "explanation": "Reported speech: I am → he was.",
+    "hints": [
+      "Compare the context and the example.",
+      "Reported speech: I am → he was.",
+      "was"
+    ]
+  },
+  {
+    "id": "post-6",
+    "unit": "Team-building",
+    "lesson": "Team-building activities",
+    "skill": "Team-building",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "Your partner cannot open a file. What do you say?",
+    "options": [
+      "Let’s try together.",
+      "Never ask me.",
+      "I am file."
+    ],
+    "correctAnswer": "Let’s try together.",
+    "explanation": "Let’s + verb offers help.",
+    "hints": [
+      "Compare the context and the example.",
+      "Let’s + verb offers help.",
+      "Let’s try together."
+    ]
+  },
+  {
+    "id": "post-7",
+    "unit": "Team-building",
+    "lesson": "Team-building activities",
+    "skill": "Team-building",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "A good partner should listen ___.",
+    "options": [
+      "carefully",
+      "expensive",
+      "tomorrow yesterday"
+    ],
+    "correctAnswer": "carefully",
+    "explanation": "Listen carefully = слушать внимательно.",
+    "hints": [
+      "Compare the context and the example.",
+      "Listen carefully = слушать внимательно.",
+      "carefully"
+    ]
+  },
+  {
+    "id": "post-8",
+    "unit": "Changes",
+    "lesson": "Living the Dream",
+    "skill": "Changes",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "Choose a polite question.",
+    "options": [
+      "Could you tell me where the bus stop is?",
+      "Where bus stop it?",
+      "Tell bus now!"
+    ],
+    "correctAnswer": "Could you tell me where the bus stop is?",
+    "explanation": "Use normal statement order after where.",
+    "hints": [
+      "Compare the context and the example.",
+      "Use normal statement order after where.",
+      "Could you tell me where the bus stop is?"
+    ]
+  },
+  {
+    "id": "post-9",
+    "unit": "Money",
+    "lesson": "Treasure Hunt",
+    "skill": "Money",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "This is the librarian ___ helped us.",
+    "options": [
+      "who",
+      "where",
+      "when"
+    ],
+    "correctAnswer": "who",
+    "explanation": "Who describes a person.",
+    "hints": [
+      "Compare the context and the example.",
+      "Who describes a person.",
+      "who"
+    ]
+  },
+  {
+    "id": "post-10",
+    "unit": "Nature",
+    "lesson": "Green living",
+    "skill": "Nature",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "Use the recycling bin to ___ waste.",
+    "options": [
+      "reduce",
+      "invite",
+      "borrow"
+    ],
+    "correctAnswer": "reduce",
+    "explanation": "Reduce waste means make less waste.",
+    "hints": [
+      "Compare the context and the example.",
+      "Reduce waste means make less waste.",
+      "reduce"
+    ]
+  },
+  {
+    "id": "post-11",
+    "unit": "Society",
+    "lesson": "Top cities",
+    "skill": "Society",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "Ask a librarian for help.",
+    "options": [
+      "Could you check this time, please?",
+      "Check you did?",
+      "Must help yesterday."
+    ],
+    "correctAnswer": "Could you check this time, please?",
+    "explanation": "Could you …, please? is a polite request.",
+    "hints": [
+      "Compare the context and the example.",
+      "Could you …, please? is a polite request.",
+      "Could you check this time, please?"
+    ]
+  },
+  {
+    "id": "post-12",
+    "unit": "Technology",
+    "lesson": "Keeping in Touch",
+    "skill": "Technology",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "If we check the log, we ___ know the sender.",
+    "options": [
+      "will",
+      "did",
+      "was"
+    ],
+    "correctAnswer": "will",
+    "explanation": "If + present, will + verb.",
+    "hints": [
+      "Compare the context and the example.",
+      "If + present, will + verb.",
+      "will"
+    ]
+  },
+  {
+    "id": "post-13",
+    "unit": "Fame",
+    "lesson": "Caught on Film",
+    "skill": "Fame",
+    "objective": "Sample topic knowledge; this is not a level assessment.",
+    "type": "choice",
+    "question": "“I am happy,” Alex said. Alex said that ___ was happy.",
+    "options": [
+      "he",
+      "I",
+      "they"
+    ],
+    "correctAnswer": "he",
+    "explanation": "Alex refers to himself, so use he.",
+    "hints": [
+      "Compare the context and the example.",
+      "Alex refers to himself, so use he.",
+      "he"
+    ]
+  },
+  {
+    "id": "link-class",
+    "unit": "Changes",
+    "lesson": "Evidence comparison",
+    "skill": "Changes",
+    "objective": "Connect two found clues and choose a supported explanation.",
+    "type": "choice",
+    "question": "The first connection",
+    "options": [
+      "The note and the computer mention the same game.",
+      "The letter is about a river.",
+      "The computer is broken."
+    ],
+    "correctAnswer": "The note and the computer mention the same game.",
+    "explanation": "Both clues point to a student project called Midnight.",
+    "hints": [
+      "Compare the context and the example.",
+      "Both clues point to a student project called Midnight.",
+      "The note and the computer mention the same game."
+    ]
+  },
+  {
+    "id": "link-library",
+    "unit": "Money",
+    "lesson": "Evidence comparison",
+    "skill": "Money",
+    "objective": "Connect two found clues and choose a supported explanation.",
+    "type": "choice",
+    "question": "The missing batteries",
+    "options": [
+      "Someone bought batteries before the meeting.",
+      "Alex bought a bridge.",
+      "The teacher lost a wallet."
+    ],
+    "correctAnswer": "Someone bought batteries before the meeting.",
+    "explanation": "The diary and receipt give a reason for a trip to the library.",
+    "hints": [
+      "Compare the context and the example.",
+      "The diary and receipt give a reason for a trip to the library.",
+      "Someone bought batteries before the meeting."
+    ]
+  },
+  {
+    "id": "link-river",
+    "unit": "Nature",
+    "lesson": "Evidence comparison",
+    "skill": "Nature",
+    "objective": "Connect two found clues and choose a supported explanation.",
+    "type": "choice",
+    "question": "The correct time",
+    "options": [
+      "The lights went out at seven o’clock.",
+      "Alex arrived at half past seven.",
+      "The bridge closed at six."
+    ],
+    "correctAnswer": "The lights went out at seven o’clock.",
+    "explanation": "The timeline shows 19:00, and the witness reports the lights.",
+    "hints": [
+      "Compare the context and the example.",
+      "The timeline shows 19:00, and the witness reports the lights.",
+      "The lights went out at seven o’clock."
+    ]
+  },
+  {
+    "id": "link-lab",
+    "unit": "Technology",
+    "lesson": "Evidence comparison",
+    "skill": "Technology",
+    "objective": "Connect two found clues and choose a supported explanation.",
+    "type": "choice",
+    "question": "Who sent the message?",
+    "options": [
+      "The extra messages came from a student project.",
+      "The teacher stole a computer.",
+      "The interview was filmed in a shop."
+    ],
+    "correctAnswer": "The extra messages came from a student project.",
+    "explanation": "The system log points to an educational project, not a crime.",
+    "hints": [
+      "Compare the context and the example.",
+      "The system log points to an educational project, not a crime.",
+      "The extra messages came from a student project."
+    ]
+  },
+  {
+    "id": "final-0",
+    "unit": "Technology",
+    "lesson": "Keeping in Touch",
+    "skill": "Technology",
+    "objective": "Compare all sources and reject an unsupported accusation.",
+    "type": "choice",
+    "question": "Where did the first strange message come from?",
+    "options": [
+      "An extra student-club project connected to the laptop.",
+      "A real police investigation.",
+      "A shop in another city."
+    ],
+    "correctAnswer": "An extra student-club project connected to the laptop.",
+    "explanation": "The letter, laptop and system log all point to a student club.",
+    "hints": [
+      "Compare the context and the example.",
+      "The letter, laptop and system log all point to a student club.",
+      "An extra student-club project connected to the laptop."
+    ]
+  },
+  {
+    "id": "final-1",
+    "unit": "Technology",
+    "lesson": "Keeping in Touch",
+    "skill": "Technology",
+    "objective": "Compare all sources and reject an unsupported accusation.",
+    "type": "choice",
+    "question": "What happened near the river at 19:00?",
+    "options": [
+      "The lights went out.",
+      "The class started.",
+      "Alex bought a bicycle."
+    ],
+    "correctAnswer": "The lights went out.",
+    "explanation": "The witness recording and the event timeline agree.",
+    "hints": [
+      "Compare the context and the example.",
+      "The witness recording and the event timeline agree.",
+      "The lights went out."
+    ]
+  },
+  {
+    "id": "final-2",
+    "unit": "Technology",
+    "lesson": "Keeping in Touch",
+    "skill": "Technology",
+    "objective": "Compare all sources and reject an unsupported accusation.",
+    "type": "choice",
+    "question": "What is the safest final conclusion?",
+    "options": [
+      "The mystery was part of a fictional learning game; nobody was in danger.",
+      "The real teacher committed a crime.",
+      "The university has disappeared."
+    ],
+    "correctAnswer": "The mystery was part of a fictional learning game; nobody was in danger.",
+    "explanation": "The final project log and archive show a safe educational game.",
+    "hints": [
+      "Compare the context and the example.",
+      "The final project log and archive show a safe educational game.",
+      "The mystery was part of a fictional learning game; nobody was in danger."
+    ]
+  }
+]

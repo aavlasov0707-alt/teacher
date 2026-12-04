@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#07182d"/><stop offset=".52" stop-color="#23354b"/><stop offset="1" stop-color="#8d6672"/></linearGradient>
+ <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#182c3b"/><stop offset=".55" stop-color="#263949"/><stop offset="1" stop-color="#102537"/></linearGradient>
+ <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6e514a"/><stop offset=".6" stop-color="#463b3a"/><stop offset="1" stop-color="#222c34"/></linearGradient>
+ <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#344455"/><stop offset="1" stop-color="#0b1727"/></linearGradient>
+ <linearGradient id="river" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#182f4c"/><stop offset=".5" stop-color="#122437"/><stop offset="1" stop-color="#091525"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#f9d6a2" stop-opacity=".65"/><stop offset="1" stop-color="#f9d6a2" stop-opacity="0"/></radialGradient>
+ <radialGradient id="blueglow"><stop stop-color="#69c6de" stop-opacity=".55"/><stop offset="1" stop-color="#69c6de" stop-opacity="0"/></radialGradient>
+ <pattern id="grain" patternUnits="userSpaceOnUse" width="110" height="95"><circle cx="7" cy="17" r="1" fill="#fff" opacity=".045"/><circle cx="52" cy="76" r="1" fill="#fff" opacity=".05"/><circle cx="87" cy="29" r=".7" fill="#fff" opacity=".06"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="13"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+ <pattern id="windows" width="85" height="90" patternUnits="userSpaceOnUse"><rect x="12" y="12" width="23" height="37" fill="#f1c78e" opacity=".2"/><rect x="50" y="12" width="24" height="37" fill="#9ca3af" opacity=".19"/></pattern>
+ <pattern id="books" width="108" height="90" patternUnits="userSpaceOnUse"><rect x="2" y="7" width="14" height="70" fill="#32495a"/><rect x="20" y="14" width="17" height="63" fill="#866c54"/><rect x="41" y="9" width="8" height="68" fill="#58777e"/><rect x="54" y="18" width="18" height="59" fill="#a07760"/><rect x="76" y="8" width="12" height="69" fill="#425a65"/><rect x="92" y="15" width="14" height="62" fill="#626473"/><path d="M20 40h17M76 22h12M92 55h14" stroke="#e1bd84" stroke-width="2" opacity=".35"/></pattern>
+</defs>
+<rect width="1440" height="810" fill="#101f2e"/><path d="M0 632L1440 580V810H0Z" fill="url(#floor)"/>
+<path d="M0 0h1440v100H0Z" fill="#0d1b28"/><path d="M0 97h1440" stroke="#8f806c" stroke-width="10" opacity=".25"/>
+<!-- giant bookcases -->
+<rect x="45" y="125" width="445" height="505" fill="#241f24" stroke="#685346" stroke-width="19"/>
+<rect x="65" y="148" width="405" height="452" fill="url(#books)"/>
+<path d="M65 236h405M65 327h405M65 418h405M65 507h405" stroke="#79614f" stroke-width="14"/>
+<rect x="962" y="106" width="430" height="523" fill="#251e23" stroke="#645042" stroke-width="20"/>
+<rect x="984" y="127" width="388" height="480" fill="url(#books)"/>
+<path d="M982 224h390M982 321h390M982 417h390M982 517h390" stroke="#80654e" stroke-width="14"/>
+<!-- arched window -->
+<path d="M549 526V249Q549 126 708 121Q868 125 868 248V526Z" fill="url(#sky)" stroke="#847562" stroke-width="21"/>
+<path d="M570 478v-218Q570 151 708 146q138 5 138 114v218" fill="none" stroke="#ddc19b" opacity=".24" stroke-width="8"/>
+<circle cx="743" cy="223" r="40" fill="#efcfab" opacity=".6"/>
+<path d="M557 446l67-67 53 22 61-61 45 43 77-31v163H557Z" fill="#182b39"/>
+<path d="M709 135v392M550 322h318" stroke="#8d7c6e" stroke-width="13"/>
+<!-- chandelier -->
+<path d="M707 0v97" stroke="#70635a" stroke-width="7"/><path d="M631 90q80 70 154 0M635 95l-31 45M785 95l30 45" stroke="#94846e" stroke-width="6" fill="none"/><circle cx="605" cy="145" r="19" fill="#f3bb75" opacity=".8"/><circle cx="815" cy="145" r="19" fill="#f3bb75" opacity=".8"/><circle cx="708" cy="150" r="18" fill="#f3bb75" opacity=".8"/><ellipse cx="714" cy="244" rx="365" ry="206" fill="url(#glow)" opacity=".24"/>
+<!-- librarian desk -->
+<path d="M442 622L1031 612 1200 701 286 717Z" fill="url(#wood)" stroke="#a18368" stroke-width="6"/>
+<path d="M286 717L1200 701 1188 762 287 785Z" fill="#30272b"/>
+<!-- diary opened -->
+<path d="M575 639q58-28 139 2 74-30 152-3v63q-82-29-152 2-72-32-139-1Z" fill="#dac9a8" stroke="#6f5245" stroke-width="4"/>
+<path d="M714 641v62M597 651q62-19 99 4M731 660q60-16 119 0M596 676q55-17 98 3M734 682q52-11 111-2" fill="none" stroke="#776f6a" stroke-width="3" opacity=".55"/>
+<!-- stamp/receipt -->
+<g transform="rotate(-12 1013 675)"><rect x="969" y="626" width="120" height="80" fill="#b5cbbf"/><path d="M985 640h85M985 657h73M985 674h91" stroke="#62786d" stroke-width="3"/></g>
+<!-- character silhouette at far end -->
+<circle cx="896" cy="460" r="32" fill="#273d4b"/><path d="M842 603q-5-114 52-113 60 3 69 113" fill="#2a4352"/>
+<path d="M0 810L290 695M1440 810l-250-112" stroke="#efc68c" opacity=".12" stroke-width="5"/>
+<rect width="1440" height="810" fill="url(#grain)"/>
+<g opacity=".9"><rect x="100" y="240" width="340" height="36" rx="5" fill="#172f3f" stroke="#9cb1ba"/><text x="112" y="263" fill="#e9d8b7" font-family="Arial,sans-serif" font-size="15" letter-spacing="1">БИБЛИОТЕКА · ВОЗВРАТ КНИГ</text></g></svg>

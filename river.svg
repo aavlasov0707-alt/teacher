@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#07182d"/><stop offset=".52" stop-color="#23354b"/><stop offset="1" stop-color="#8d6672"/></linearGradient>
+ <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#182c3b"/><stop offset=".55" stop-color="#263949"/><stop offset="1" stop-color="#102537"/></linearGradient>
+ <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6e514a"/><stop offset=".6" stop-color="#463b3a"/><stop offset="1" stop-color="#222c34"/></linearGradient>
+ <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#344455"/><stop offset="1" stop-color="#0b1727"/></linearGradient>
+ <linearGradient id="river" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#182f4c"/><stop offset=".5" stop-color="#122437"/><stop offset="1" stop-color="#091525"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#f9d6a2" stop-opacity=".65"/><stop offset="1" stop-color="#f9d6a2" stop-opacity="0"/></radialGradient>
+ <radialGradient id="blueglow"><stop stop-color="#69c6de" stop-opacity=".55"/><stop offset="1" stop-color="#69c6de" stop-opacity="0"/></radialGradient>
+ <pattern id="grain" patternUnits="userSpaceOnUse" width="110" height="95"><circle cx="7" cy="17" r="1" fill="#fff" opacity=".045"/><circle cx="52" cy="76" r="1" fill="#fff" opacity=".05"/><circle cx="87" cy="29" r=".7" fill="#fff" opacity=".06"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="13"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+ <pattern id="windows" width="85" height="90" patternUnits="userSpaceOnUse"><rect x="12" y="12" width="23" height="37" fill="#f1c78e" opacity=".2"/><rect x="50" y="12" width="24" height="37" fill="#9ca3af" opacity=".19"/></pattern>
+ <pattern id="books" width="108" height="90" patternUnits="userSpaceOnUse"><rect x="2" y="7" width="14" height="70" fill="#32495a"/><rect x="20" y="14" width="17" height="63" fill="#866c54"/><rect x="41" y="9" width="8" height="68" fill="#58777e"/><rect x="54" y="18" width="18" height="59" fill="#a07760"/><rect x="76" y="8" width="12" height="69" fill="#425a65"/><rect x="92" y="15" width="14" height="62" fill="#626473"/><path d="M20 40h17M76 22h12M92 55h14" stroke="#e1bd84" stroke-width="2" opacity=".35"/></pattern>
+</defs>
+<rect width="1440" height="810" fill="url(#sky)"/>
+<circle cx="1075" cy="198" r="69" fill="#f6c2a2" opacity=".76"/><circle cx="1075" cy="198" r="170" fill="url(#glow)" opacity=".7"/>
+<g fill="#f5dbc8" opacity=".5"><circle cx="92" cy="73" r="2"/><circle cx="253" cy="105" r="2"/><circle cx="461" cy="61" r="2"/><circle cx="626" cy="113" r="2"/><circle cx="824" cy="69" r="2"/><circle cx="1281" cy="94" r="2"/></g>
+<!-- skyline -->
+<path d="M0 355h66v-80h92v66h72v-114h76v110h90v-149h88v165h74v-102h90v103h67v-85h80v102h96v-108h88v105h79v-143h93v157h86v-77h87v90h75v-150h93v155H1440v178H0Z" fill="#17283a"/>
+<path d="M0 365h1440" stroke="#fac89a" stroke-width="4" opacity=".1"/>
+<rect y="370" width="1440" height="440" fill="url(#river)"/>
+<g opacity=".22" stroke="#edb685" stroke-width="3"><path d="M70 471h249M404 501h294M836 454h270M195 592h327M793 611h263M1021 550h315M370 697h359"/></g>
+<!-- raised riverbank terrace -->
+<path d="M0 442L545 402 846 480 1440 485V523L833 521 538 460 0 505Z" fill="#43535b"/>
+<path d="M0 443L545 401 846 480 1440 485" stroke="#a3aab0" stroke-width="10" fill="none"/>
+<path d="M0 537L537 483 820 549 1440 552" stroke="#899aa1" stroke-width="13" fill="none" opacity=".8"/>
+<path d="M0 621L511 554 797 619 1440 610" stroke="#687e87" stroke-width="11" fill="none" opacity=".65"/>
+<!-- lovers bridge (stylized) -->
+<path d="M280 331L1339 397" stroke="#53697d" stroke-width="21"/><path d="M280 335L1339 399" stroke="#efc49f" stroke-width="5"/>
+<path d="M895 135L943 377L915 376Z" fill="#738797"/><path d="M898 135L915 376" stroke="#9eb3c1" stroke-width="7"/>
+<g stroke="#9bb0c0" stroke-width="2" opacity=".8"><path d="M901 156L357 337M901 156L490 347M904 156L641 358M904 156L783 370M901 156L1019 382M901 156L1169 389M901 156L1290 395"/></g>
+<!-- lamps embankment -->
+<g stroke="#1f2a35" stroke-width="7"><path d="M105 379v277M419 405v269M1224 458v230"/></g>
+<g fill="#ffd29a"><circle cx="105" cy="375" r="14"/><circle cx="419" cy="400" r="14"/><circle cx="1224" cy="454" r="14"/></g>
+<g fill="url(#glow)"><circle cx="105" cy="380" r="82"/><circle cx="419" cy="401" r="80"/><circle cx="1224" cy="451" r="90"/></g>
+<!-- close foreground terrace -->
+<path d="M0 688L540 620 1440 707V810H0Z" fill="#182a36"/><path d="M0 686L540 620 1440 707" stroke="#a0a3a0" stroke-width="10"/>
+<path d="M0 765L540 697 1440 785" stroke="#6e8793" stroke-width="3" opacity=".35"/>
+<rect x="170" y="651" width="149" height="19" rx="4" fill="#7f6861"/><path d="M185 669v51M308 669v51" stroke="#333b45" stroke-width="12"/>
+<!-- postcard on bench -->
+<g transform="rotate(-6 255 656)"><rect x="214" y="630" width="78" height="53" fill="#e2c6ab"/><path d="M226 670l21-21 16 10 19-21" stroke="#7293a1" stroke-width="4" fill="none"/></g>
+<rect width="1440" height="810" fill="url(#grain)"/>
+<g opacity=".9"><rect x="100" y="585" width="340" height="36" rx="5" fill="#172f3f" stroke="#9cb1ba"/><text x="112" y="608" fill="#e9d8b7" font-family="Arial,sans-serif" font-size="15" letter-spacing="1">ТУРА · МОСТ ВЛЮБЛЁННЫХ</text></g></svg>
